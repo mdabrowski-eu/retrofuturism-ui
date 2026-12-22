@@ -20,6 +20,7 @@ Requires Node 20.19+ and pnpm 10.
 | `pnpm build`     | Build the library, then type-check and build the demo                |
 | `pnpm build:ui`  | Build only `packages/ui` into `packages/ui/dist`                     |
 | `pnpm typecheck` | Build the library types and type-check every package                 |
+| `pnpm test`      | Run the library's Vitest unit tests (pure logic in `src/lib`)        |
 | `pnpm preview`   | Serve the production build of the demo                               |
 
 The library build emits `dist/index.js` (ESM), `dist/index.cjs` (CJS), `dist/index.d.ts` (+ per-module declarations), `dist/styles.css` (compiled, self-contained), `dist/theme.css` (Tailwind v4 tokens) and `dist/fonts.css` (IBM Plex Mono from Google Fonts).
@@ -109,12 +110,16 @@ function ReactorPanel() {
 | Group | Components |
 | --- | --- |
 | Core (Radix-backed where applicable) | `Button`, `Input`, `TerminalInput`, `Textarea`, `Label`, `Checkbox`, `Switch`, `Select*`, `Tabs*`, `Dialog*` (`variant="hazard"`), `Panel*` / `Card*`, `Badge`, `Table*`, `Alert*`, `Toast*` + `ToasterProvider`/`useToast`, `Tooltip*` |
+| Controls | `Knob`, `GuardedSwitch`, `HoldToConfirmButton`, `CodeEntry`, `CommandPalette`, `Menubar*`, `ContextMenu*` |
+| Instruments | `Oscilloscope`, `StripChart`, `Sparkline`, `RadarSweep`, `AnalogGauge`, `SevenSegmentDisplay`, `SplitFlapDisplay`, `AnnunciatorPanel`, `HexDump` |
+| Text mode | `TeletypeText`, `AsciiProgress`, `AsciiSpinner`, `Ticker`, `TerminalWindow` |
 | Signature | `SegmentedBar`, `StatusList`/`StatusRow`, `TerminalLog`, `CRTFrame`, `CRTProvider`/`useCRT`, `CipherText`, `BootSequence`, `BlinkingCursor` |
-| Utilities | `cn`, `buttonVariants`, `badgeVariants`, `panelVariants`, `resolveThresholdTone`, `usePrefersReducedMotion` |
+| Screen effects | `SignalLoss`, `CRTPowerScreen`, `useDegauss` |
+| Utilities | `cn`, `buttonVariants`, `badgeVariants`, `panelVariants`, `resolveThresholdTone`, `resolveAlertZones`, `usePrefersReducedMotion`, `OSCILLOSCOPE_WAVEFORMS`, `ASCII_SPINNER_FRAMES`, `SPLIT_FLAP_CHARACTERS` |
 
 ## Motion and accessibility
 
-- GSAP (via `useGSAP` for automatic cleanup) drives the signature moments: `CipherText` scramble, `BootSequence` power-on, the dialog's CRT power-on, the `Alert` scanline wipe and the block cursor. Hover, focus and tab highlights are plain CSS.
-- `prefers-reduced-motion: reduce` disables every GSAP timeline, the CSS enter/exit animations, blinking and the flicker/scanline roll.
-- `CipherText` exposes the final text to assistive technology through a visually hidden copy, so screen readers never hear the scramble.
+- GSAP (via `useGSAP` for automatic cleanup) drives the signature moments: `CipherText` scramble, `BootSequence` power-on, the dialog's CRT power-on, the `Alert` scanline wipe, the block cursor, the `AnalogGauge` needle, `SplitFlapDisplay` flaps, `TeletypeText`, the hold-to-confirm fill and the power-off/degauss transitions. Canvas instruments (`Oscilloscope`, `SignalLoss` static) share GSAP's ticker. `RadarSweep` and `Ticker` are pure CSS. Hover, focus and tab highlights are plain CSS.
+- `prefers-reduced-motion: reduce` disables every GSAP timeline, the CSS enter/exit animations, blinking and the flicker/scanline roll. Animated instruments render a single still frame, and `Ticker` becomes a static, scrollable strip.
+- `CipherText`, `TeletypeText` and `SplitFlapDisplay` expose their final text to assistive technology through a visually hidden copy, so screen readers never hear the animation. Instruments carry `role="img"`/`"meter"`/`"slider"`/`"progressbar"` with text equivalents, and `AnnunciatorPanel` announces new alarms through an assertive live region.
 - All CRT overlays are `aria-hidden` and `pointer-events: none`.

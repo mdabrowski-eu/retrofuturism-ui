@@ -1,4 +1,11 @@
-export type GalleryCategory = "Controls" | "Layout & feedback" | "Signature" | "Providers";
+export type GalleryCategory =
+  | "Controls"
+  | "Instruments"
+  | "Text mode"
+  | "Layout & feedback"
+  | "Signature"
+  | "Screen effects"
+  | "Providers";
 
 export interface GalleryEntry {
   id: string;
@@ -8,7 +15,15 @@ export interface GalleryEntry {
   exampleFileName: string;
 }
 
-export const GALLERY_CATEGORIES: readonly GalleryCategory[] = ["Controls", "Layout & feedback", "Signature", "Providers"];
+export const GALLERY_CATEGORIES: readonly GalleryCategory[] = [
+  "Controls",
+  "Instruments",
+  "Text mode",
+  "Layout & feedback",
+  "Signature",
+  "Screen effects",
+  "Providers",
+];
 
 export const GALLERY_ENTRIES: readonly GalleryEntry[] = [
   {
@@ -66,6 +81,146 @@ export const GALLERY_ENTRIES: readonly GalleryEntry[] = [
     category: "Controls",
     description: "Keyboard-navigable tabs; the active trigger is inverted.",
     exampleFileName: "tabs-example",
+  },
+  {
+    id: "knob",
+    title: "Knob",
+    category: "Controls",
+    description: "Rotary control with a lamp ring. Drag vertically or use arrows, Page Up/Down and Home/End.",
+    exampleFileName: "knob-example",
+  },
+  {
+    id: "guarded-switch",
+    title: "GuardedSwitch",
+    category: "Controls",
+    description: "A switch under a flip-up safety cover. The switch stays locked until the cover is raised.",
+    exampleFileName: "guarded-switch-example",
+  },
+  {
+    id: "hold-to-confirm-button",
+    title: "HoldToConfirmButton",
+    category: "Controls",
+    description: "Destructive action that fires only after being held. Works with pointer, Space and Enter.",
+    exampleFileName: "hold-to-confirm-button-example",
+  },
+  {
+    id: "code-entry",
+    title: "CodeEntry",
+    category: "Controls",
+    description: "Segmented code field backed by one real input, so paste and one-time-code autofill work.",
+    exampleFileName: "code-entry-example",
+  },
+  {
+    id: "command-palette",
+    title: "CommandPalette",
+    category: "Controls",
+    description: "Ctrl/⌘+K launcher with fuzzy search, groups, recent commands and Tab completion.",
+    exampleFileName: "command-palette-example",
+  },
+  {
+    id: "menubar",
+    title: "Menubar",
+    category: "Controls",
+    description: "DOS-style menu bar with underlined mnemonics, shortcuts and checkbox items.",
+    exampleFileName: "menubar-example",
+  },
+  {
+    id: "context-menu",
+    title: "ContextMenu",
+    category: "Controls",
+    description: "Right-click menu sharing the Menubar styling.",
+    exampleFileName: "context-menu-example",
+  },
+  {
+    id: "oscilloscope",
+    title: "Oscilloscope",
+    category: "Instruments",
+    description: "Canvas trace with phosphor persistence. Built-in waveforms or your own function.",
+    exampleFileName: "oscilloscope-example",
+  },
+  {
+    id: "strip-chart",
+    title: "StripChart & Sparkline",
+    category: "Instruments",
+    description: "Chart-recorder trace with threshold lines, plus an inline Sparkline for compact trends.",
+    exampleFileName: "strip-chart-example",
+  },
+  {
+    id: "radar-sweep",
+    title: "RadarSweep",
+    category: "Instruments",
+    description: "Rotating beam whose contacts flare as it passes over them. Pure CSS animation.",
+    exampleFileName: "radar-sweep-example",
+  },
+  {
+    id: "analog-gauge",
+    title: "AnalogGauge",
+    category: "Instruments",
+    description: "Needle dial with painted warning and critical zones and a springy needle.",
+    exampleFileName: "analog-gauge-example",
+  },
+  {
+    id: "seven-segment-display",
+    title: "SevenSegmentDisplay",
+    category: "Instruments",
+    description: "LED digits with decimal points, colons and faint unlit segments.",
+    exampleFileName: "seven-segment-display-example",
+  },
+  {
+    id: "split-flap-display",
+    title: "SplitFlapDisplay",
+    category: "Instruments",
+    description: "Departure-board flaps that roll forward through the drum to each new character.",
+    exampleFileName: "split-flap-display-example",
+  },
+  {
+    id: "annunciator-panel",
+    title: "AnnunciatorPanel",
+    category: "Instruments",
+    description: "Caution and warning lamps that flash until acknowledged, with a master caution button.",
+    exampleFileName: "annunciator-panel-example",
+  },
+  {
+    id: "hex-dump",
+    title: "HexDump",
+    category: "Instruments",
+    description: "Offset, hex and ASCII columns. Changed bytes flash briefly.",
+    exampleFileName: "hex-dump-example",
+  },
+  {
+    id: "teletype-text",
+    title: "TeletypeText",
+    category: "Text mode",
+    description: "Types text out character by character. Screen readers get the full text at once.",
+    exampleFileName: "teletype-text-example",
+  },
+  {
+    id: "ascii-progress",
+    title: "AsciiProgress",
+    category: "Text mode",
+    description: "[####....] progress bar, with a bouncing indeterminate mode.",
+    exampleFileName: "ascii-progress-example",
+  },
+  {
+    id: "ascii-spinner",
+    title: "AsciiSpinner",
+    category: "Text mode",
+    description: "Character-cell spinners in five styles.",
+    exampleFileName: "ascii-spinner-example",
+  },
+  {
+    id: "ticker",
+    title: "Ticker",
+    category: "Text mode",
+    description: "Constant-speed news crawl that pauses on hover and goes static under reduced motion.",
+    exampleFileName: "ticker-example",
+  },
+  {
+    id: "terminal-window",
+    title: "TerminalWindow",
+    category: "Text mode",
+    description: "Turbo Vision-style window: framed title, hard shadow, close control and optional dragging.",
+    exampleFileName: "terminal-window-example",
   },
   {
     id: "dialog",
@@ -164,6 +319,27 @@ export const GALLERY_ENTRIES: readonly GalleryEntry[] = [
     category: "Signature",
     description: "Inline block cursor with a phosphor-decay blink.",
     exampleFileName: "blinking-cursor-example",
+  },
+  {
+    id: "signal-loss",
+    title: "SignalLoss",
+    category: "Screen effects",
+    description: "Covers content with static and a NO SIGNAL card while a feed is down.",
+    exampleFileName: "signal-loss-example",
+  },
+  {
+    id: "crt-power-screen",
+    title: "CRTPowerScreen",
+    category: "Screen effects",
+    description: "Collapses to a dot when powered off and warms up when powered on.",
+    exampleFileName: "crt-power-screen-example",
+  },
+  {
+    id: "degauss",
+    title: "useDegauss",
+    category: "Screen effects",
+    description: "The wobble and colour smear of a monitor's DEGAUSS button.",
+    exampleFileName: "degauss-example",
   },
   {
     id: "theme-provider",

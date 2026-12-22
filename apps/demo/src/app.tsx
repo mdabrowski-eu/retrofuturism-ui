@@ -1,8 +1,12 @@
-import { CRTProvider, ThemeProvider, ToasterProvider, TooltipProvider } from "@retrofuturism/ui";
+import { AsciiSpinner, CRTProvider, ThemeProvider, ToasterProvider, TooltipProvider } from "@retrofuturism/ui";
+import { lazy, Suspense } from "react";
 import { MissionControlDashboard } from "./dashboard/mission-control-dashboard";
-import { ComponentGalleryPage } from "./gallery/component-gallery-page";
 import { useHashRoute, type AppRoute } from "./routing/use-hash-route";
 import { useScrollToRouteTarget } from "./routing/use-scroll-to-route-target";
+
+const ComponentGalleryPage = lazy(() =>
+  import("./gallery/component-gallery-page").then((module) => ({ default: module.ComponentGalleryPage })),
+);
 
 export function App() {
   return (
@@ -20,6 +24,23 @@ export function App() {
 
 function RoutedPage() {
   const route = useHashRoute();
+  return (
+    <Suspense fallback={<PageLoadingIndicator />}>
+      <ScrolledPage route={route} />
+    </Suspense>
+  );
+}
+
+function PageLoadingIndicator() {
+  return (
+    <div className="grid min-h-screen place-content-center">
+      <AsciiSpinner variant="blocks" label="Loading field manual" showLabel />
+    </div>
+  );
+}
+
+/** Scrolls only after the (possibly lazy) page has mounted, so deep links find their section. */
+function ScrolledPage({ route }: { route: AppRoute }) {
   useScrollToRouteTarget(route);
   return renderPage(route);
 }
