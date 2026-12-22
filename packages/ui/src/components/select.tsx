@@ -1,6 +1,13 @@
 import { Select as SelectPrimitive } from "radix-ui";
 import { forwardRef, type ComponentPropsWithoutRef, type ComponentRef } from "react";
 import { cn, fieldClassName } from "../lib/class-names";
+import {
+  menuIndicatorClassName,
+  menuItemClassName,
+  menuLabelClassName,
+  menuSeparatorClassName,
+  menuSurfaceClassName,
+} from "../lib/menu-class-names";
 
 export const Select = SelectPrimitive.Root;
 export const SelectGroup = SelectPrimitive.Group;
@@ -40,9 +47,8 @@ export const SelectContent = forwardRef<
         position={position}
         sideOffset={sideOffset}
         className={cn(
-          "relative z-50 max-h-(--radix-select-content-available-height) min-w-(--radix-select-trigger-width)",
-          "overflow-hidden border border-crt-primary bg-crt-background font-crt text-crt-primary glow-box",
-          "motion-safe:data-[state=open]:animate-crt-wipe-down",
+          menuSurfaceClassName,
+          "relative max-h-(--radix-select-content-available-height) min-w-(--radix-select-trigger-width)",
           className,
         )}
         {...props}
@@ -66,7 +72,7 @@ export const SelectLabel = forwardRef<
   return (
     <SelectPrimitive.Label
       ref={ref}
-      className={cn("px-2 py-1 text-[10px] uppercase tracking-widest text-crt-primary-muted", className)}
+      className={cn(menuLabelClassName, className)}
       {...props}
     />
   );
@@ -79,15 +85,10 @@ export const SelectItem = forwardRef<
   return (
     <SelectPrimitive.Item
       ref={ref}
-      className={cn(
-        "relative flex cursor-pointer select-none items-center gap-2 py-1.5 pl-6 pr-3 text-xs uppercase tracking-wider outline-hidden",
-        "data-highlighted:bg-crt-primary data-highlighted:text-crt-background",
-        "data-disabled:pointer-events-none data-disabled:opacity-40",
-        className,
-      )}
+      className={cn(menuItemClassName, className)}
       {...props}
     >
-      <SelectPrimitive.ItemIndicator className="absolute left-2" aria-hidden="true">
+      <SelectPrimitive.ItemIndicator className={menuIndicatorClassName} aria-hidden="true">
         ›
       </SelectPrimitive.ItemIndicator>
       <SelectPrimitive.ItemText>{children}</SelectPrimitive.ItemText>
@@ -99,5 +100,5 @@ export const SelectSeparator = forwardRef<
   ComponentRef<typeof SelectPrimitive.Separator>,
   ComponentPropsWithoutRef<typeof SelectPrimitive.Separator>
 >(function SelectSeparator({ className, ...props }, ref) {
-  return <SelectPrimitive.Separator ref={ref} className={cn("my-1 h-px bg-crt-dim", className)} {...props} />;
+  return <SelectPrimitive.Separator ref={ref} className={cn(menuSeparatorClassName, className)} {...props} />;
 });

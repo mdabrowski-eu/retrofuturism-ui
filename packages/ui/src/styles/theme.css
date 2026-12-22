@@ -65,6 +65,7 @@
   --animate-crt-fade-in: rf-fade-in 150ms ease-out;
   --animate-crt-fade-out: rf-fade-out 150ms ease-in forwards;
   --animate-crt-line-in: rf-line-in 260ms steps(10, end);
+  --animate-crt-byte-flash: rf-byte-flash 900ms ease-out;
 }
 
 /* Glow follows the element's text colour unless --rf-glow-color is set. */
@@ -85,6 +86,15 @@
 
   [data-crt-glow="off"] & {
     box-shadow: none;
+  }
+}
+
+/* Glow for SVG shapes, which ignore box-shadow and text-shadow. */
+@utility glow-drop {
+  filter: drop-shadow(0 0 2px color-mix(in srgb, var(--rf-glow-color, currentColor) 75%, transparent));
+
+  [data-crt-glow="off"] & {
+    filter: none;
   }
 }
 
@@ -138,6 +148,49 @@
     .rf-scanlines::after,
     .rf-flicker {
       animation: none;
+    }
+  }
+
+  /* Leading edge points at 12 o'clock; the afterglow trails counter-clockwise. */
+  .rf-radar-sweep {
+    background: conic-gradient(
+      from 0deg,
+      transparent 0deg 250deg,
+      color-mix(in srgb, currentColor 28%, transparent) 352deg,
+      currentColor 360deg
+    );
+  }
+
+  .rf-signal-roll {
+    background: linear-gradient(
+      to bottom,
+      transparent,
+      color-mix(in srgb, var(--rf-primary) 18%, transparent),
+      transparent
+    );
+  }
+
+  /* Blips share the sweep period and are phase-shifted by bearing, so each flares as the beam passes. */
+  @media (prefers-reduced-motion: no-preference) {
+    .rf-radar-sweep {
+      animation: rf-radar-spin var(--rf-sweep-period, 4s) linear infinite;
+    }
+
+    .rf-radar-blip {
+      animation: rf-radar-decay var(--rf-sweep-period, 4s) linear infinite;
+    }
+
+    .rf-ticker-track {
+      animation: rf-ticker-scroll var(--rf-ticker-duration, 30s) linear infinite;
+    }
+
+    .rf-ticker-pausable:hover .rf-ticker-track,
+    .rf-ticker-pausable:focus-within .rf-ticker-track {
+      animation-play-state: paused;
+    }
+
+    .rf-signal-roll {
+      animation: rf-signal-roll 2.6s linear infinite;
     }
   }
 }
@@ -199,6 +252,43 @@
   }
   to {
     clip-path: inset(0% 0% 0% 0%);
+  }
+}
+
+@keyframes rf-byte-flash {
+  from {
+    background-color: var(--rf-primary);
+    color: var(--rf-background);
+  }
+}
+
+@keyframes rf-radar-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes rf-radar-decay {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0.12;
+  }
+}
+
+@keyframes rf-ticker-scroll {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes rf-signal-roll {
+  from {
+    transform: translateY(-100%);
+  }
+  to {
+    transform: translateY(400%);
   }
 }
 

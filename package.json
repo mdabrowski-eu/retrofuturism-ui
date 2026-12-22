@@ -13,6 +13,7 @@
     "dev": "pnpm build:ui && pnpm --parallel --recursive run dev",
     "preview": "pnpm --filter @retrofuturism/demo preview",
     "typecheck": "pnpm build:ui && pnpm --recursive run typecheck",
+    "test": "pnpm --recursive run test",
     "clean": "pnpm --recursive run clean"
   }
 }

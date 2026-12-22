@@ -1,21 +1,11 @@
 import type { HTMLAttributes, ReactNode } from "react";
 import { cn } from "../lib/class-names";
+import { normalizeToRange } from "../lib/range";
 import { signalToneTextClassNames, type SignalTone } from "../lib/signal-tone";
+import { resolveThresholdTone, type MeterThresholds } from "../lib/thresholds";
+import { MeterReadout } from "./meter-readout";
 
-export interface MeterThresholds {
-  warningThreshold?: number;
-  criticalThreshold?: number;
-  /** Whether readings `above` or `below` the thresholds are dangerous. */
-  alertWhen?: "above" | "below";
-}
-
-export function resolveThresholdTone(value: number, thresholds: MeterThresholds): SignalTone {
-  const isBreached = (threshold: number | undefined) =>
-    threshold !== undefined && (thresholds.alertWhen === "below" ? value <= threshold : value >= threshold);
-  if (isBreached(thresholds.criticalThreshold)) return "critical";
-  if (isBreached(thresholds.warningThreshold)) return "warning";
-  return "nominal";
-}
+export { resolveThresholdTone, type MeterThresholds };
 
 export interface SegmentedBarProps extends Omit<HTMLAttributes<HTMLDivElement>, "children">, MeterThresholds {
   value: number;
@@ -31,8 +21,7 @@ export interface SegmentedBarProps extends Omit<HTMLAttributes<HTMLDivElement>, 
 }
 
 function countFilledSegments(value: number, min: number, max: number, segments: number): number {
-  const ratio = max === min ? 0 : (value - min) / (max - min);
-  return Math.round(Math.min(Math.max(ratio, 0), 1) * segments);
+  return Math.round(normalizeToRange(value, min, max) * segments);
 }
 
 export function SegmentedBar({
@@ -66,23 +55,13 @@ export function SegmentedBar({
       className={cn("flex flex-col gap-1.5 font-crt", orientation === "vertical" && "items-center", className)}
       {...props}
     >
-      <SegmentedBarReadout label={label} value={showValue ? formattedValue : undefined} tone={resolvedTone} />
+      <MeterReadout label={label} value={showValue ? formattedValue : undefined} tone={resolvedTone} />
       <SegmentTrack
         segments={segments}
         filledSegments={filledSegments}
         tone={resolvedTone}
         orientation={orientation}
       />
-    </div>
-  );
-}
-
-function SegmentedBarReadout({ label, value, tone }: { label: ReactNode; value: ReactNode; tone: SignalTone }) {
-  if (label === undefined && value === undefined) return null;
-  return (
-    <div className="flex items-baseline justify-between gap-3 text-[11px] uppercase tracking-widest">
-      {label !== undefined && <span className="text-crt-primary-muted">{label}</span>}
-      {value !== undefined && <span className={cn("tabular-nums font-semibold", signalToneTextClassNames[tone])}>{value}</span>}
     </div>
   );
 }

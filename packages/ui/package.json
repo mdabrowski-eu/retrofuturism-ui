@@ -34,6 +34,8 @@
     "watch:types": "tsc --project tsconfig.build.json --watch --preserveWatchOutput",
     "watch:css": "tailwindcss --input src/styles/index.css --output dist/styles.css --watch",
     "typecheck": "tsc --project tsconfig.json",
+    "test": "vitest run",
+    "test:watch": "vitest",
     "clean": "node -e \"require('node:fs').rmSync('dist', { recursive: true, force: true })\""
   },
   "peerDependencies": {
@@ -58,6 +60,7 @@
     "react-dom": "^19.3.1",
     "tailwindcss": "^4.3.5",
     "typescript": "^7.1.2",
-    "vite": "^8.4.5"
+    "vite": "^8.4.5",
+    "vitest": "^5.1.2"
   }
 }

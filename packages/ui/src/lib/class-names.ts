@@ -19,6 +19,7 @@ const RETRO_ANIMATION_TOKENS = [
   "crt-fade-in",
   "crt-fade-out",
   "crt-line-in",
+  "crt-byte-flash",
 ];
 
 const mergeTailwindClasses = extendTailwindMerge({
