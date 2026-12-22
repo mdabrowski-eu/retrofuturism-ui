@@ -1,4 +1,4 @@
-import { HexDump } from "@retrofuturism/ui";
+import { HexDump } from "@michal.dabrowski/retrofuturism-ui";
 import { encodeTelemetryFrame } from "../data/telemetry-frame";
 import type { TelemetryReading } from "../hooks/use-telemetry-feed";
 

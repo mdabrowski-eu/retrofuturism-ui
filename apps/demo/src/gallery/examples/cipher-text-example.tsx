@@ -1,4 +1,4 @@
-import { Button, CipherText } from "@retrofuturism/ui";
+import { Button, CipherText } from "@michal.dabrowski/retrofuturism-ui";
 import { useState } from "react";
 
 export default function CipherTextExample() {

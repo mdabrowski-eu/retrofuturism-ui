@@ -1,4 +1,4 @@
-import { Button, TerminalWindow } from "@retrofuturism/ui";
+import { Button, TerminalWindow } from "@michal.dabrowski/retrofuturism-ui";
 import { useState } from "react";
 
 export default function TerminalWindowExample() {

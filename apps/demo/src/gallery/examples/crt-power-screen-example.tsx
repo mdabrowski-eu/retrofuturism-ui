@@ -1,4 +1,4 @@
-import { Button, CRTFrame, CRTPowerScreen, TeletypeText } from "@retrofuturism/ui";
+import { Button, CRTFrame, CRTPowerScreen, TeletypeText } from "@michal.dabrowski/retrofuturism-ui";
 import { useState } from "react";
 
 export default function CRTPowerScreenExample() {

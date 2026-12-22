@@ -1,4 +1,4 @@
-import { Badge, CipherText } from "@retrofuturism/ui";
+import { Badge, CipherText } from "@michal.dabrowski/retrofuturism-ui";
 import type { HTMLAttributes } from "react";
 import type { AppPage } from "../routing/use-hash-route";
 import { CrtEffectToggles } from "./crt-effect-toggles";

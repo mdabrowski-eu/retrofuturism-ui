@@ -1,4 +1,4 @@
-import { Knob } from "@retrofuturism/ui";
+import { Knob } from "@michal.dabrowski/retrofuturism-ui";
 import { useState } from "react";
 
 export default function KnobExample() {

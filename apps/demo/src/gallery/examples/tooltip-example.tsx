@@ -1,4 +1,4 @@
-import { Button, Tooltip, TooltipContent, TooltipTrigger } from "@retrofuturism/ui";
+import { Button, Tooltip, TooltipContent, TooltipTrigger } from "@michal.dabrowski/retrofuturism-ui";
 
 // Requires <TooltipProvider> higher in the tree.
 export default function TooltipExample() {

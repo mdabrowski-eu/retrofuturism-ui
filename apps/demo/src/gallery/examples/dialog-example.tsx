@@ -8,7 +8,7 @@ import {
   DialogHeader,
   DialogTitle,
   DialogTrigger,
-} from "@retrofuturism/ui";
+} from "@michal.dabrowski/retrofuturism-ui";
 
 export default function DialogExample() {
   return (

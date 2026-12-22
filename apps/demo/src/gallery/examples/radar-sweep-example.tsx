@@ -1,4 +1,4 @@
-import { RadarSweep, type RadarContact } from "@retrofuturism/ui";
+import { RadarSweep, type RadarContact } from "@michal.dabrowski/retrofuturism-ui";
 
 const CONTACTS: RadarContact[] = [
   { id: "freighter", bearingDegrees: 40, distance: 0.62, label: "FRT-12" },

@@ -1,4 +1,4 @@
-import { Button, SignalLoss, StatusList, StatusRow } from "@retrofuturism/ui";
+import { Button, SignalLoss, StatusList, StatusRow } from "@michal.dabrowski/retrofuturism-ui";
 import { useState } from "react";
 
 export default function SignalLossExample() {

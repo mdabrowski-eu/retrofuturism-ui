@@ -1,4 +1,4 @@
-import { Panel, PanelContent, PanelHeader, PanelTitle, SegmentedBar } from "@retrofuturism/ui";
+import { Panel, PanelContent, PanelHeader, PanelTitle, SegmentedBar } from "@michal.dabrowski/retrofuturism-ui";
 import type { HTMLAttributes } from "react";
 import { useFluctuatingReading } from "../hooks/use-fluctuating-reading";
 

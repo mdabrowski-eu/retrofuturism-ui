@@ -1,4 +1,4 @@
-import type { LogLevel, NoticeTone } from "@retrofuturism/ui";
+import type { LogLevel, NoticeTone } from "@michal.dabrowski/retrofuturism-ui";
 import type { LaunchPhase } from "../hooks/use-launch-sequence";
 
 export interface LaunchPhaseAnnouncement {

@@ -6,7 +6,7 @@ import {
   TooltipTrigger,
   useTheme,
   type RetroTheme,
-} from "@retrofuturism/ui";
+} from "@michal.dabrowski/retrofuturism-ui";
 
 const THEME_PRESENTATION: Record<RetroTheme, { label: string; description: string }> = {
   phosphor: { label: "Phosphor", description: "P1 green phosphor tube" },

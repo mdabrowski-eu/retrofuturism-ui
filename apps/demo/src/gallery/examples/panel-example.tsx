@@ -6,7 +6,7 @@ import {
   PanelFooter,
   PanelHeader,
   PanelTitle,
-} from "@retrofuturism/ui";
+} from "@michal.dabrowski/retrofuturism-ui";
 
 // `Card`, `CardHeader`, `CardTitle`, ... are aliases of the Panel components.
 export default function PanelExample() {

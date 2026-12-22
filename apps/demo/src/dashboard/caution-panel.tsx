@@ -9,7 +9,7 @@ import {
   type AnnunciatorState,
   type LogLevel,
   type SignalTone,
-} from "@retrofuturism/ui";
+} from "@michal.dabrowski/retrofuturism-ui";
 import type { HTMLAttributes, ReactNode } from "react";
 import { CHANNEL_CODES } from "../data/telemetry-channel-codes";
 import type { TelemetryReading } from "../hooks/use-telemetry-feed";

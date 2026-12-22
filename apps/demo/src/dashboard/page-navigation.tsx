@@ -1,4 +1,4 @@
-import { Button } from "@retrofuturism/ui";
+import { Button } from "@michal.dabrowski/retrofuturism-ui";
 import { PAGE_HREFS, type AppPage } from "../routing/use-hash-route";
 
 const PAGE_LABELS: Record<AppPage, string> = {

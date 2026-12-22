@@ -14,7 +14,7 @@ import {
   TerminalInput,
   useToast,
   type LogLevel,
-} from "@retrofuturism/ui";
+} from "@michal.dabrowski/retrofuturism-ui";
 import { useId, useState, type ReactNode } from "react";
 
 const MINIMUM_AUTHORIZATION_CODE_LENGTH = 4;

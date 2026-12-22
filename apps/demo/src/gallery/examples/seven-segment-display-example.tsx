@@ -1,4 +1,4 @@
-import { SevenSegmentDisplay } from "@retrofuturism/ui";
+import { SevenSegmentDisplay } from "@michal.dabrowski/retrofuturism-ui";
 import { useEffect, useState } from "react";
 
 function formatCountdown(totalSeconds: number): string {

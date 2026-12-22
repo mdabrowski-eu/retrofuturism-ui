@@ -1,4 +1,4 @@
-import { Badge } from "@retrofuturism/ui";
+import { Badge } from "@michal.dabrowski/retrofuturism-ui";
 
 export default function BadgeExample() {
   return (

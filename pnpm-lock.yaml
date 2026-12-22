@@ -10,7 +10,7 @@ importers:
 
   apps/demo:
     dependencies:
-      '@retrofuturism/ui':
+      '@michal.dabrowski/retrofuturism-ui':
         specifier: workspace:*
         version: link:../../packages/ui
       react:

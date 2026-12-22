@@ -8,7 +8,7 @@ import {
   TabsContent,
   TabsList,
   TabsTrigger,
-} from "@retrofuturism/ui";
+} from "@michal.dabrowski/retrofuturism-ui";
 import type { HTMLAttributes } from "react";
 import type { SystemLog } from "../hooks/use-system-log";
 import type { TelemetryReading } from "../hooks/use-telemetry-feed";

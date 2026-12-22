@@ -1,4 +1,4 @@
-import { Label, TerminalInput } from "@retrofuturism/ui";
+import { Label, TerminalInput } from "@michal.dabrowski/retrofuturism-ui";
 import { useState } from "react";
 
 export default function TerminalInputExample() {

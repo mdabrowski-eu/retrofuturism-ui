@@ -1,4 +1,4 @@
-import { Label, Textarea } from "@retrofuturism/ui";
+import { Label, Textarea } from "@michal.dabrowski/retrofuturism-ui";
 
 export default function TextareaExample() {
   return (

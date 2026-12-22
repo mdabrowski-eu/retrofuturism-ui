@@ -1,4 +1,4 @@
-import { Badge, BootSequence, useDegauss } from "@retrofuturism/ui";
+import { Badge, BootSequence, useDegauss } from "@michal.dabrowski/retrofuturism-ui";
 import { useState } from "react";
 import { BOOT_LINES } from "../data/log-messages";
 import { CHANNEL_CODES } from "../data/telemetry-channel-codes";
@@ -102,7 +102,7 @@ function DashboardFooter() {
       className="flex flex-wrap items-center justify-between gap-2 border-t border-crt-dim pt-3 text-[10px] uppercase tracking-[0.3em] text-crt-primary-muted"
     >
       <span>Helios-Kane Industrial // Oracle/9 Mainframe // Console 04</span>
-      <Badge variant="muted">@retrofuturism/ui v0.1.0</Badge>
+      <Badge variant="muted">@michal.dabrowski/retrofuturism-ui v0.1.0</Badge>
     </footer>
   );
 }

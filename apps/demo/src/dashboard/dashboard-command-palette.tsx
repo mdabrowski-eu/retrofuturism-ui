@@ -5,7 +5,7 @@ import {
   useTheme,
   type CommandPaletteCommand,
   type LogLevel,
-} from "@retrofuturism/ui";
+} from "@michal.dabrowski/retrofuturism-ui";
 import type { ReactNode } from "react";
 import { PAGE_HREFS } from "../routing/use-hash-route";
 import type { DashboardActions } from "./dashboard-menubar";

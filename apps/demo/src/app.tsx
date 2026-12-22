@@ -1,4 +1,4 @@
-import { AsciiSpinner, CRTProvider, ThemeProvider, ToasterProvider, TooltipProvider } from "@retrofuturism/ui";
+import { AsciiSpinner, CRTProvider, ThemeProvider, ToasterProvider, TooltipProvider } from "@michal.dabrowski/retrofuturism-ui";
 import { lazy, Suspense } from "react";
 import { MissionControlDashboard } from "./dashboard/mission-control-dashboard";
 import { useHashRoute, type AppRoute } from "./routing/use-hash-route";

@@ -1,4 +1,4 @@
-import { Label, Switch } from "@retrofuturism/ui";
+import { Label, Switch } from "@michal.dabrowski/retrofuturism-ui";
 import { useState } from "react";
 
 export default function SwitchExample() {

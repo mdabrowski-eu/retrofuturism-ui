@@ -1,4 +1,4 @@
-import { Button, SegmentedBar } from "@retrofuturism/ui";
+import { Button, SegmentedBar } from "@michal.dabrowski/retrofuturism-ui";
 import { useState } from "react";
 
 export default function SegmentedBarExample() {

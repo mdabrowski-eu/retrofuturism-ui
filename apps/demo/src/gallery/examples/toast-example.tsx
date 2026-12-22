@@ -1,4 +1,4 @@
-import { Button, useToast } from "@retrofuturism/ui";
+import { Button, useToast } from "@michal.dabrowski/retrofuturism-ui";
 
 // Requires <ToasterProvider> higher in the tree.
 export default function ToastExample() {

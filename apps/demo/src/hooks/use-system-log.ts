@@ -1,4 +1,4 @@
-import type { LogLevel, TerminalLogEntry } from "@retrofuturism/ui";
+import type { LogLevel, TerminalLogEntry } from "@michal.dabrowski/retrofuturism-ui";
 import { useCallback, useMemo, useRef, useState, type ReactNode } from "react";
 import { INITIAL_LOG_MESSAGES } from "../data/log-messages";
 

@@ -1,4 +1,4 @@
-import { Label, Switch, Tooltip, TooltipContent, TooltipTrigger, useCRT, type CRTEffectName } from "@retrofuturism/ui";
+import { Label, Switch, Tooltip, TooltipContent, TooltipTrigger, useCRT, type CRTEffectName } from "@michal.dabrowski/retrofuturism-ui";
 import { useId } from "react";
 
 const TOGGLEABLE_EFFECTS: ReadonlyArray<{ effectName: CRTEffectName; label: string; description: string }> = [

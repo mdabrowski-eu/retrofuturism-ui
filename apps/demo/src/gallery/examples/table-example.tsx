@@ -7,7 +7,7 @@ import {
   TableHead,
   TableHeader,
   TableRow,
-} from "@retrofuturism/ui";
+} from "@michal.dabrowski/retrofuturism-ui";
 
 const CREW = [
   { name: "R. Hale", role: "Commander", heartRate: 64, status: "Awake" },

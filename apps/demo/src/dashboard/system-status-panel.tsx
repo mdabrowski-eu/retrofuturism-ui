@@ -7,7 +7,7 @@ import {
   StatusList,
   StatusRow,
   type SignalTone,
-} from "@retrofuturism/ui";
+} from "@michal.dabrowski/retrofuturism-ui";
 import type { HTMLAttributes } from "react";
 import { useFluctuatingReading } from "../hooks/use-fluctuating-reading";
 

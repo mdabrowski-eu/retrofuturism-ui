@@ -1,4 +1,4 @@
-import { resolveThresholdTone } from "@retrofuturism/ui";
+import { resolveThresholdTone } from "@michal.dabrowski/retrofuturism-ui";
 import type { TelemetryReading } from "../hooks/use-telemetry-feed";
 
 const FRAME_HEADER = [0x4b, 0x53, 0x37, 0x46];

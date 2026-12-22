@@ -2,7 +2,7 @@
  * Retrofuturism UI: design tokens, Tailwind v4 theme mapping and CRT effects.
  *
  * Plain-CSS consumers receive this file compiled inside `styles.css`.
- * Tailwind v4 consumers can `@import "@retrofuturism/ui/theme.css"` to use the
+ * Tailwind v4 consumers can `@import "@michal.dabrowski/retrofuturism-ui/theme.css"` to use the
  * same tokens (`bg-crt-background`, `text-crt-primary`, `glow-text`, ...).
  */
 

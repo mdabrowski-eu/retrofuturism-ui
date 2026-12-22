@@ -1,4 +1,4 @@
-import { Label, Switch, useCRT, type CRTEffectName } from "@retrofuturism/ui";
+import { Label, Switch, useCRT, type CRTEffectName } from "@michal.dabrowski/retrofuturism-ui";
 
 const EFFECT_NAMES: CRTEffectName[] = ["scanlines", "vignette", "flicker", "glow"];
 

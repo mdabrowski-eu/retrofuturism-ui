@@ -1,4 +1,4 @@
-import { Button } from "@retrofuturism/ui";
+import { Button } from "@michal.dabrowski/retrofuturism-ui";
 
 export default function ButtonExample() {
   return (

@@ -11,7 +11,7 @@
     "clean": "node -e \"require('node:fs').rmSync('dist', { recursive: true, force: true })\""
   },
   "dependencies": {
-    "@retrofuturism/ui": "workspace:*",
+    "@michal.dabrowski/retrofuturism-ui": "workspace:*",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },

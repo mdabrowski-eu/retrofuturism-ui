@@ -15,7 +15,7 @@ import {
   type BadgeProps,
   type LogLevel,
   type SignalTone,
-} from "@retrofuturism/ui";
+} from "@michal.dabrowski/retrofuturism-ui";
 import { useState, type HTMLAttributes, type ReactNode } from "react";
 import type { TelemetryReading } from "../hooks/use-telemetry-feed";
 import { TelemetryRowContextMenu } from "./telemetry-row-context-menu";

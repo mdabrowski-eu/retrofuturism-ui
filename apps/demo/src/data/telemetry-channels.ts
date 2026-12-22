@@ -1,4 +1,4 @@
-import type { MeterThresholds } from "@retrofuturism/ui";
+import type { MeterThresholds } from "@michal.dabrowski/retrofuturism-ui";
 import type { FluctuationProfile } from "../hooks/use-fluctuating-reading";
 
 export interface TelemetryChannel {

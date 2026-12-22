@@ -1,4 +1,4 @@
-import { ASCII_SPINNER_FRAMES, AsciiSpinner, type AsciiSpinnerVariant } from "@retrofuturism/ui";
+import { ASCII_SPINNER_FRAMES, AsciiSpinner, type AsciiSpinnerVariant } from "@michal.dabrowski/retrofuturism-ui";
 
 const VARIANTS = Object.keys(ASCII_SPINNER_FRAMES) as AsciiSpinnerVariant[];
 

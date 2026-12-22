@@ -1,4 +1,4 @@
-import { AnalogGauge, Knob, Panel, PanelContent, PanelHeader, PanelTitle, SevenSegmentDisplay } from "@retrofuturism/ui";
+import { AnalogGauge, Knob, Panel, PanelContent, PanelHeader, PanelTitle, SevenSegmentDisplay } from "@michal.dabrowski/retrofuturism-ui";
 import { useState, type HTMLAttributes } from "react";
 import type { TelemetryReading } from "../hooks/use-telemetry-feed";
 

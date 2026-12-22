@@ -1,4 +1,4 @@
-import { Button, cn, useToast } from "@retrofuturism/ui";
+import { Button, cn, useToast } from "@michal.dabrowski/retrofuturism-ui";
 
 interface CodeBlockProps {
   code: string;

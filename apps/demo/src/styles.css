@@ -1,5 +1,5 @@
 @import "tailwindcss";
-@import "@retrofuturism/ui/theme.css";
+@import "@michal.dabrowski/retrofuturism-ui/theme.css";
 
 /* Generate the utilities used inside the component library alongside the app's own. */
-@source "../node_modules/@retrofuturism/ui/dist";
+@source "../node_modules/@michal.dabrowski/retrofuturism-ui/dist";

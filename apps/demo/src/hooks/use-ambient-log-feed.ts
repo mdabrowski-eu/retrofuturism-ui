@@ -1,4 +1,4 @@
-import type { LogLevel } from "@retrofuturism/ui";
+import type { LogLevel } from "@michal.dabrowski/retrofuturism-ui";
 import type { ReactNode } from "react";
 import { AMBIENT_LOG_MESSAGES } from "../data/log-messages";
 import { useInterval } from "./use-interval";

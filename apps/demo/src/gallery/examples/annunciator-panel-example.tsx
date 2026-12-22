@@ -1,4 +1,4 @@
-import { AnnunciatorPanel, Button, type Annunciator, type AnnunciatorState } from "@retrofuturism/ui";
+import { AnnunciatorPanel, Button, type Annunciator, type AnnunciatorState } from "@michal.dabrowski/retrofuturism-ui";
 import { useState } from "react";
 
 const INITIAL_ANNUNCIATORS: Annunciator[] = [

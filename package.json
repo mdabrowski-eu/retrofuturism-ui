@@ -8,7 +8,7 @@
   },
   "scripts": {
     "build": "pnpm build:ui && pnpm build:demo",
-    "build:ui": "pnpm --filter @retrofuturism/ui build",
+    "build:ui": "pnpm --filter @michal.dabrowski/retrofuturism-ui build",
     "build:demo": "pnpm --filter @retrofuturism/demo build",
     "dev": "pnpm build:ui && pnpm --parallel --recursive run dev",
     "preview": "pnpm --filter @retrofuturism/demo preview",

@@ -1,4 +1,4 @@
-import { Ticker } from "@retrofuturism/ui";
+import { Ticker } from "@michal.dabrowski/retrofuturism-ui";
 
 const HEADLINES = [
   "Kestrel-7 enters stable orbit",

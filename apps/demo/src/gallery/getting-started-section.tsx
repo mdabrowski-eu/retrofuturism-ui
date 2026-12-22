@@ -1,4 +1,4 @@
-import { Panel, PanelContent, PanelDescription, PanelHeader, PanelTitle } from "@retrofuturism/ui";
+import { Panel, PanelContent, PanelDescription, PanelHeader, PanelTitle } from "@michal.dabrowski/retrofuturism-ui";
 import { sectionElementId } from "../routing/use-hash-route";
 import { CodeBlock } from "./code-block";
 import { INSTALL_SNIPPET, PLAIN_CSS_SNIPPET, PROVIDERS_SNIPPET, TAILWIND_CSS_SNIPPET } from "./getting-started-snippets";

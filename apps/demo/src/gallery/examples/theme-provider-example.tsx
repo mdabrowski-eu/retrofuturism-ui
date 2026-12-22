@@ -1,4 +1,4 @@
-import { Button, RETRO_THEMES, useTheme } from "@retrofuturism/ui";
+import { Button, RETRO_THEMES, useTheme } from "@michal.dabrowski/retrofuturism-ui";
 
 // Requires <ThemeProvider> at the root; it sets data-theme on <html>.
 export default function ThemeProviderExample() {

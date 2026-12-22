@@ -7,7 +7,7 @@ import {
   SevenSegmentDisplay,
   useToast,
   type LogLevel,
-} from "@retrofuturism/ui";
+} from "@michal.dabrowski/retrofuturism-ui";
 import { useId, useState, type ReactNode } from "react";
 import { LAUNCH_AUTHORIZATION_CODE, useLaunchSequence, type LaunchSequence } from "../hooks/use-launch-sequence";
 import { announceLaunchPhase } from "./launch-phase-announcements";

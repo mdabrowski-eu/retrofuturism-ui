@@ -1,4 +1,4 @@
-import { Alert, AlertDescription, AlertTitle } from "@retrofuturism/ui";
+import { Alert, AlertDescription, AlertTitle } from "@michal.dabrowski/retrofuturism-ui";
 
 export default function AlertExample() {
   return (

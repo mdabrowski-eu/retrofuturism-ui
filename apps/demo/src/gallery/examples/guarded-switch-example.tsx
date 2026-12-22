@@ -1,4 +1,4 @@
-import { GuardedSwitch } from "@retrofuturism/ui";
+import { GuardedSwitch } from "@michal.dabrowski/retrofuturism-ui";
 import { useState } from "react";
 
 export default function GuardedSwitchExample() {

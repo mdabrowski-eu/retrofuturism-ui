@@ -1,4 +1,4 @@
-import { Button, CRTFrame, CRTPowerScreen, Label, Switch, TerminalLog } from "@retrofuturism/ui";
+import { Button, CRTFrame, CRTPowerScreen, Label, Switch, TerminalLog } from "@michal.dabrowski/retrofuturism-ui";
 import { useId, useState } from "react";
 import { useAmbientLogFeed } from "../hooks/use-ambient-log-feed";
 import type { SystemLog } from "../hooks/use-system-log";

@@ -1,4 +1,4 @@
-import { AnalogGauge, Button } from "@retrofuturism/ui";
+import { AnalogGauge, Button } from "@michal.dabrowski/retrofuturism-ui";
 import { useState } from "react";
 
 export default function AnalogGaugeExample() {

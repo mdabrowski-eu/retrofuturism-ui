@@ -1,4 +1,4 @@
-import { Panel, PanelContent, PanelHeader, PanelTitle, SplitFlapDisplay } from "@retrofuturism/ui";
+import { Panel, PanelContent, PanelHeader, PanelTitle, SplitFlapDisplay } from "@michal.dabrowski/retrofuturism-ui";
 import { useState, type HTMLAttributes } from "react";
 import { useInterval } from "../hooks/use-interval";
 

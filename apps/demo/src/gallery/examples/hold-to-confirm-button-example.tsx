@@ -1,4 +1,4 @@
-import { HoldToConfirmButton, useToast } from "@retrofuturism/ui";
+import { HoldToConfirmButton, useToast } from "@michal.dabrowski/retrofuturism-ui";
 
 export default function HoldToConfirmButtonExample() {
   const { showToast } = useToast();

@@ -1,4 +1,4 @@
-import { Button, CRTFrame, SegmentedBar, useDegauss } from "@retrofuturism/ui";
+import { Button, CRTFrame, SegmentedBar, useDegauss } from "@michal.dabrowski/retrofuturism-ui";
 
 export default function DegaussExample() {
   const { targetRef, degauss } = useDegauss();

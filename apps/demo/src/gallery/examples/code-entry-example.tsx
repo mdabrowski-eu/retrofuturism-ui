@@ -1,4 +1,4 @@
-import { CodeEntry, Label } from "@retrofuturism/ui";
+import { CodeEntry, Label } from "@michal.dabrowski/retrofuturism-ui";
 import { useState } from "react";
 
 const LAUNCH_CODE = "424242";

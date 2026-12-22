@@ -1,4 +1,4 @@
-import { Button, TerminalLog, type TerminalLogEntry } from "@retrofuturism/ui";
+import { Button, TerminalLog, type TerminalLogEntry } from "@michal.dabrowski/retrofuturism-ui";
 import { useState } from "react";
 
 const INITIAL_ENTRIES: TerminalLogEntry[] = [

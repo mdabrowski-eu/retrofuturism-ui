@@ -1,4 +1,4 @@
-import { Button, SplitFlapDisplay } from "@retrofuturism/ui";
+import { Button, SplitFlapDisplay } from "@michal.dabrowski/retrofuturism-ui";
 import { useState } from "react";
 
 const DEPARTURES = ["LUNA 09:45", "MARS 11:20", "TITAN DELAYED", "EUROPA 14:05"];

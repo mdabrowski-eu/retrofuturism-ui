@@ -1,4 +1,4 @@
-import { Button, CommandPalette, useTheme, useToast, type CommandPaletteCommand } from "@retrofuturism/ui";
+import { Button, CommandPalette, useTheme, useToast, type CommandPaletteCommand } from "@michal.dabrowski/retrofuturism-ui";
 import { useState } from "react";
 
 function useExampleCommands(): CommandPaletteCommand[] {

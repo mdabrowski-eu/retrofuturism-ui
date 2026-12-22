@@ -1,4 +1,4 @@
-import { HexDump } from "@retrofuturism/ui";
+import { HexDump } from "@michal.dabrowski/retrofuturism-ui";
 import { useEffect, useState } from "react";
 
 const BOOT_SECTOR = Array.from(new TextEncoder().encode("KESTREL-7 FLIGHT COMPUTER\0\x01\x02 BOOT OK\n"));

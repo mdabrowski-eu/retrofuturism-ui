@@ -10,7 +10,7 @@ import {
   type BadgeProps,
   type OscilloscopeWaveformName,
   type SignalTone,
-} from "@retrofuturism/ui";
+} from "@michal.dabrowski/retrofuturism-ui";
 import type { HTMLAttributes } from "react";
 import type { TelemetryReading } from "../hooks/use-telemetry-feed";
 

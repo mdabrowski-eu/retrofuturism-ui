@@ -16,7 +16,7 @@ import {
   Textarea,
   useToast,
   type LogLevel,
-} from "@retrofuturism/ui";
+} from "@michal.dabrowski/retrofuturism-ui";
 import { useId, useState, type FormEvent, type ReactNode } from "react";
 
 const TARGET_SUBSYSTEMS = ["Navigation", "Life support", "Reactor", "Comms array", "Cryo bay 3"] as const;

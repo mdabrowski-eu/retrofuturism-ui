@@ -1,4 +1,4 @@
-import { Button, TeletypeText } from "@retrofuturism/ui";
+import { Button, TeletypeText } from "@michal.dabrowski/retrofuturism-ui";
 import { useState } from "react";
 
 const TRANSMISSIONS = [

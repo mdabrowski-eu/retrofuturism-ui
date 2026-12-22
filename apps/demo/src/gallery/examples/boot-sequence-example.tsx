@@ -1,4 +1,4 @@
-import { BootSequence, Button, StatusList, StatusRow } from "@retrofuturism/ui";
+import { BootSequence, Button, StatusList, StatusRow } from "@michal.dabrowski/retrofuturism-ui";
 import { useState } from "react";
 
 const BOOT_LINES = ["POWER-ON SELF TEST ...... OK", "LOADING CREW MANIFEST ... OK"];

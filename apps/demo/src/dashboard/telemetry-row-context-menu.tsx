@@ -8,7 +8,7 @@ import {
   ContextMenuTrigger,
   useToast,
   type LogLevel,
-} from "@retrofuturism/ui";
+} from "@michal.dabrowski/retrofuturism-ui";
 import type { ReactElement, ReactNode } from "react";
 import type { TelemetryReading } from "../hooks/use-telemetry-feed";
 

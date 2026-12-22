@@ -1,4 +1,4 @@
-import { Badge, Panel, PanelContent, PanelHeader, PanelTitle, RadarSweep, type RadarContact } from "@retrofuturism/ui";
+import { Badge, Panel, PanelContent, PanelHeader, PanelTitle, RadarSweep, type RadarContact } from "@michal.dabrowski/retrofuturism-ui";
 import { useState, type HTMLAttributes } from "react";
 import { useInterval } from "../hooks/use-interval";
 

@@ -1,4 +1,4 @@
-import { AsciiSpinner, Button, SignalLoss, TeletypeText, TerminalWindow, type LogLevel } from "@retrofuturism/ui";
+import { AsciiSpinner, Button, SignalLoss, TeletypeText, TerminalWindow, type LogLevel } from "@michal.dabrowski/retrofuturism-ui";
 import type { ReactNode } from "react";
 import { useCommsLink, useRelayTranscript, type CommsLinkState } from "../hooks/use-comms-link";
 

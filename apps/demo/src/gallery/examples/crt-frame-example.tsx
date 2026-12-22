@@ -1,4 +1,4 @@
-import { BlinkingCursor, CRTFrame } from "@retrofuturism/ui";
+import { BlinkingCursor, CRTFrame } from "@michal.dabrowski/retrofuturism-ui";
 
 export default function CRTFrameExample() {
   return (

@@ -7,7 +7,7 @@
 A React + TypeScript component library with a 1970s/80s CRT terminal aesthetic: phosphor-green and industrial-amber themes, scanlines, framed panels, segmented gauges and GSAP-driven "signature" animations. Built on Radix UI primitives, Tailwind CSS v4, `class-variance-authority` and GSAP.
 
 ```
-packages/ui     @retrofuturism/ui   – the publishable library (ESM + CJS + .d.ts + CSS)
+packages/ui     @michal.dabrowski/retrofuturism-ui   – the publishable library (ESM + CJS + .d.ts + CSS)
 apps/demo       @retrofuturism/demo – "Mission Control" dashboard + component reference page
 ```
 
@@ -34,7 +34,7 @@ The library build emits `dist/index.js` (ESM), `dist/index.cjs` (CJS), `dist/ind
 ## Using it in another project
 
 ```bash
-npm install @retrofuturism/ui react react-dom
+npm install @michal.dabrowski/retrofuturism-ui react react-dom
 ```
 
 ### 1. Import the CSS
@@ -42,8 +42,8 @@ npm install @retrofuturism/ui react react-dom
 **Plain CSS (no Tailwind needed)** – import the compiled stylesheet once at your app entry:
 
 ```ts
-import "@retrofuturism/ui/fonts.css"; // optional: IBM Plex Mono via Google Fonts
-import "@retrofuturism/ui/styles.css";
+import "@michal.dabrowski/retrofuturism-ui/fonts.css"; // optional: IBM Plex Mono via Google Fonts
+import "@michal.dabrowski/retrofuturism-ui/styles.css";
 ```
 
 **Tailwind v4 project** – share one Tailwind pipeline so you can also use the tokens (`bg-crt-background`, `text-crt-primary`, `border-crt-dim`, `glow-text`, `hazard-stripes`, …) in your own markup:
@@ -51,14 +51,14 @@ import "@retrofuturism/ui/styles.css";
 ```css
 /* app.css */
 @import "tailwindcss";
-@import "@retrofuturism/ui/theme.css";
-@source "../node_modules/@retrofuturism/ui/dist";
+@import "@michal.dabrowski/retrofuturism-ui/theme.css";
+@source "../node_modules/@michal.dabrowski/retrofuturism-ui/dist";
 ```
 
 ### 2. Wrap your app
 
 ```tsx
-import { CRTProvider, ThemeProvider, ToasterProvider, TooltipProvider } from "@retrofuturism/ui";
+import { CRTProvider, ThemeProvider, ToasterProvider, TooltipProvider } from "@michal.dabrowski/retrofuturism-ui";
 
 export function App() {
   return (
@@ -79,7 +79,7 @@ export function App() {
 import {
   Button, CipherText, Panel, PanelContent, PanelHeader, PanelTitle,
   SegmentedBar, StatusList, StatusRow, TerminalLog, useToast,
-} from "@retrofuturism/ui";
+} from "@michal.dabrowski/retrofuturism-ui";
 
 function ReactorPanel() {
   const { showToast } = useToast();

@@ -1,4 +1,4 @@
-import { BlinkingCursor } from "@retrofuturism/ui";
+import { BlinkingCursor } from "@michal.dabrowski/retrofuturism-ui";
 
 export default function BlinkingCursorExample() {
   return (

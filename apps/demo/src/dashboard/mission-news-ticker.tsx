@@ -1,4 +1,4 @@
-import { resolveThresholdTone, Ticker, type SignalTone } from "@retrofuturism/ui";
+import { resolveThresholdTone, Ticker, type SignalTone } from "@michal.dabrowski/retrofuturism-ui";
 import type { HTMLAttributes } from "react";
 import { CHANNEL_CODES } from "../data/telemetry-channel-codes";
 import { findReading, type TelemetryReading } from "../hooks/use-telemetry-feed";

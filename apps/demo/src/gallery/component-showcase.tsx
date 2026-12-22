@@ -1,4 +1,4 @@
-import { Badge, Panel, PanelContent, PanelDescription, PanelHeader, PanelTitle } from "@retrofuturism/ui";
+import { Badge, Panel, PanelContent, PanelDescription, PanelHeader, PanelTitle } from "@michal.dabrowski/retrofuturism-ui";
 import { componentSectionHref, sectionElementId } from "../routing/use-hash-route";
 import { CodeBlock } from "./code-block";
 import { loadExample } from "./example-registry";

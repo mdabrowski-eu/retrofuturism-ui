@@ -1,4 +1,4 @@
-import { StatusList, StatusRow } from "@retrofuturism/ui";
+import { StatusList, StatusRow } from "@michal.dabrowski/retrofuturism-ui";
 
 export default function StatusRowExample() {
   return (

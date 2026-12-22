@@ -1,4 +1,4 @@
-import { Tabs, TabsContent, TabsList, TabsTrigger } from "@retrofuturism/ui";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@michal.dabrowski/retrofuturism-ui";
 
 export default function TabsExample() {
   return (

@@ -1,4 +1,4 @@
-import { Button, Oscilloscope, OSCILLOSCOPE_WAVEFORMS, type OscilloscopeWaveformName } from "@retrofuturism/ui";
+import { Button, Oscilloscope, OSCILLOSCOPE_WAVEFORMS, type OscilloscopeWaveformName } from "@michal.dabrowski/retrofuturism-ui";
 import { useState } from "react";
 
 const WAVEFORM_NAMES = Object.keys(OSCILLOSCOPE_WAVEFORMS) as OscilloscopeWaveformName[];

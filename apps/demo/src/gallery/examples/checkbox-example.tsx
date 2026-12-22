@@ -1,4 +1,4 @@
-import { Checkbox, Label } from "@retrofuturism/ui";
+import { Checkbox, Label } from "@michal.dabrowski/retrofuturism-ui";
 import { useState } from "react";
 
 export default function CheckboxExample() {

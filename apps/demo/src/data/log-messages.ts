@@ -1,4 +1,4 @@
-import type { LogLevel } from "@retrofuturism/ui";
+import type { LogLevel } from "@michal.dabrowski/retrofuturism-ui";
 
 export const BOOT_LINES = [
   "HELIOS-KANE INDUSTRIAL // ORACLE/9 MAINFRAME",

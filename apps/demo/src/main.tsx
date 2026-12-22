@@ -1,4 +1,4 @@
-import "@retrofuturism/ui/fonts.css";
+import "@michal.dabrowski/retrofuturism-ui/fonts.css";
 import "./styles.css";
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";

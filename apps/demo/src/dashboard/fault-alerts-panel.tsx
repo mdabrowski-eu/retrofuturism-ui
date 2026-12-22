@@ -13,7 +13,7 @@ import {
   useToast,
   type LogLevel,
   type NoticeTone,
-} from "@retrofuturism/ui";
+} from "@michal.dabrowski/retrofuturism-ui";
 import { useState, type HTMLAttributes, type ReactNode } from "react";
 
 interface ActiveFault {

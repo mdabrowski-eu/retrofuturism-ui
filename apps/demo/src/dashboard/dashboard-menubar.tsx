@@ -11,7 +11,7 @@ import {
   useCRT,
   useTheme,
   type CRTEffectName,
-} from "@retrofuturism/ui";
+} from "@michal.dabrowski/retrofuturism-ui";
 import { PAGE_HREFS } from "../routing/use-hash-route";
 
 export interface DashboardActions {

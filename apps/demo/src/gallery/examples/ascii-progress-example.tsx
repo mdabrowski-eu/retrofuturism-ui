@@ -1,4 +1,4 @@
-import { AsciiProgress } from "@retrofuturism/ui";
+import { AsciiProgress } from "@michal.dabrowski/retrofuturism-ui";
 import { useEffect, useState } from "react";
 
 export default function AsciiProgressExample() {

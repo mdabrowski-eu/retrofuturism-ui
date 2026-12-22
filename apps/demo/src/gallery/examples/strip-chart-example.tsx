@@ -1,4 +1,4 @@
-import { Sparkline, StripChart } from "@retrofuturism/ui";
+import { Sparkline, StripChart } from "@michal.dabrowski/retrofuturism-ui";
 import { useEffect, useState } from "react";
 
 function nextReading(previous: number): number {

@@ -1,4 +1,4 @@
-import { Input, Label } from "@retrofuturism/ui";
+import { Input, Label } from "@michal.dabrowski/retrofuturism-ui";
 
 export default function InputExample() {
   return (

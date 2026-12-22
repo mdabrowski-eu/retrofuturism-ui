@@ -1,4 +1,4 @@
-import { cn } from "@retrofuturism/ui";
+import { cn } from "@michal.dabrowski/retrofuturism-ui";
 import { componentSectionHref } from "../routing/use-hash-route";
 import { GALLERY_CATEGORIES, GALLERY_ENTRIES, type GalleryCategory } from "./gallery-entries";
 import { GETTING_STARTED_SECTION_ID } from "./getting-started-section";
