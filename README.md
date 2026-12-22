@@ -1,5 +1,9 @@
 # Retrofuturism UI
 
+[![Demo site](https://github.com/mdabrowski-eu/retrofuturism-ui/actions/workflows/demo-pages.yml/badge.svg)](https://github.com/mdabrowski-eu/retrofuturism-ui/actions/workflows/demo-pages.yml)
+
+**Live demo:** [Mission Control dashboard](https://mdabrowski-eu.github.io/retrofuturism-ui/) · [Component reference](https://mdabrowski-eu.github.io/retrofuturism-ui/#/components)
+
 A React + TypeScript component library with a 1970s/80s CRT terminal aesthetic: phosphor-green and industrial-amber themes, scanlines, framed panels, segmented gauges and GSAP-driven "signature" animations. Built on Radix UI primitives, Tailwind CSS v4, `class-variance-authority` and GSAP.
 
 ```
@@ -8,6 +12,8 @@ apps/demo       @retrofuturism/demo – "Mission Control" dashboard + component 
 ```
 
 The demo has two pages: the dashboard at `#/` and a component reference at `#/components`, which renders every component live next to its usage snippet. Each snippet is the source of a file in `apps/demo/src/gallery/examples/`, so preview and code never drift; add a file there and an entry in `gallery-entries.ts` to document a new component.
+
+Every push to `main` runs `.github/workflows/demo-pages.yml`: type-check, unit tests and a full build, then a deploy of `apps/demo/dist` to GitHub Pages. Pull requests run the same checks without deploying.
 
 ## Workspace scripts
 
