@@ -1,0 +1,63 @@
+{
+  "name": "@retrofuturism/ui",
+  "version": "0.1.0",
+  "description": "Retro-futuristic CRT terminal UI components for React: phosphor and amber themes, Radix primitives, GSAP signature animations.",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./styles.css": "./dist/styles.css",
+    "./theme.css": "./dist/theme.css",
+    "./fonts.css": "./dist/fonts.css",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "pnpm clean && pnpm build:js && pnpm build:types && pnpm build:css",
+    "build:js": "vite build",
+    "build:types": "tsc --project tsconfig.build.json",
+    "build:css": "tailwindcss --input src/styles/index.css --output dist/styles.css --minify && node scripts/copy-css-assets.mjs",
+    "dev": "pnpm run \"/^watch:/\"",
+    "watch:js": "vite build --watch",
+    "watch:types": "tsc --project tsconfig.build.json --watch --preserveWatchOutput",
+    "watch:css": "tailwindcss --input src/styles/index.css --output dist/styles.css --watch",
+    "typecheck": "tsc --project tsconfig.json",
+    "clean": "node -e \"require('node:fs').rmSync('dist', { recursive: true, force: true })\""
+  },
+  "peerDependencies": {
+    "react": "^18.2.0 || ^19.0.0",
+    "react-dom": "^18.2.0 || ^19.0.0"
+  },
+  "dependencies": {
+    "@gsap/react": "^2.1.2",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "gsap": "^3.15.1",
+    "radix-ui": "^1.9.1",
+    "tailwind-merge": "^3.7.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5"
+  }
+}

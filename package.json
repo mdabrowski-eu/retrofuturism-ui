@@ -1,0 +1,18 @@
+{
+  "name": "retrofuturism-ui-workspace",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.23.0",
+  "engines": {
+    "node": ">=20.19"
+  },
+  "scripts": {
+    "build": "pnpm build:ui && pnpm build:demo",
+    "build:ui": "pnpm --filter @retrofuturism/ui build",
+    "build:demo": "pnpm --filter @retrofuturism/demo build",
+    "dev": "pnpm build:ui && pnpm --parallel --recursive run dev",
+    "preview": "pnpm --filter @retrofuturism/demo preview",
+    "typecheck": "pnpm build:ui && pnpm --recursive run typecheck",
+    "clean": "pnpm --recursive run clean"
+  }
+}

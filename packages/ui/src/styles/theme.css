@@ -1,0 +1,239 @@
+/*
+ * Retrofuturism UI: design tokens, Tailwind v4 theme mapping and CRT effects.
+ *
+ * Plain-CSS consumers receive this file compiled inside `styles.css`.
+ * Tailwind v4 consumers can `@import "@retrofuturism/ui/theme.css"` to use the
+ * same tokens (`bg-crt-background`, `text-crt-primary`, `glow-text`, ...).
+ */
+
+@layer base {
+  :root,
+  [data-theme="phosphor"] {
+    --rf-background: #050805;
+    --rf-surface: #0a110b;
+    --rf-primary: #33ff66;
+    --rf-primary-muted: #27b84f;
+    --rf-dim: #145224;
+    --rf-warning: #ff9900;
+    --rf-critical: #ff3b2f;
+  }
+
+  [data-theme="amber"] {
+    --rf-background: #0a0806;
+    --rf-surface: #140d07;
+    --rf-primary: #ff7a00;
+    --rf-primary-muted: #c45e00;
+    --rf-dim: #5c2d00;
+    --rf-warning: #ffc21a;
+    --rf-critical: #ff3d1f;
+  }
+
+  :root,
+  [data-theme] {
+    --rf-font-mono: "IBM Plex Mono", "JetBrains Mono", "Share Tech Mono", ui-monospace, SFMono-Regular,
+      Menlo, Consolas, monospace;
+    --rf-scanline-color: rgb(0 0 0 / 0.34);
+    color-scheme: dark;
+  }
+
+  html[data-theme] {
+    background-color: var(--rf-background);
+  }
+
+  [data-rf-root] ::selection {
+    background-color: var(--rf-primary);
+    color: var(--rf-background);
+  }
+}
+
+@theme inline {
+  --color-crt-background: var(--rf-background);
+  --color-crt-surface: var(--rf-surface);
+  --color-crt-primary: var(--rf-primary);
+  --color-crt-primary-muted: var(--rf-primary-muted);
+  --color-crt-dim: var(--rf-dim);
+  --color-crt-warning: var(--rf-warning);
+  --color-crt-critical: var(--rf-critical);
+  --font-crt: var(--rf-font-mono);
+}
+
+@theme {
+  --animate-crt-blink: rf-blink 1s steps(1, end) infinite;
+  --animate-crt-off: rf-crt-off 180ms cubic-bezier(0.7, 0, 1, 1) forwards;
+  --animate-crt-wipe-down: rf-wipe-down 140ms steps(5, end);
+  --animate-crt-wipe-right: rf-wipe-right 220ms steps(8, end);
+  --animate-crt-fade-in: rf-fade-in 150ms ease-out;
+  --animate-crt-fade-out: rf-fade-out 150ms ease-in forwards;
+  --animate-crt-line-in: rf-line-in 260ms steps(10, end);
+}
+
+/* Glow follows the element's text colour unless --rf-glow-color is set. */
+@utility glow-text {
+  text-shadow:
+    0 0 1px color-mix(in srgb, var(--rf-glow-color, currentColor) 60%, transparent),
+    0 0 8px color-mix(in srgb, var(--rf-glow-color, currentColor) 45%, transparent);
+
+  [data-crt-glow="off"] & {
+    text-shadow: none;
+  }
+}
+
+@utility glow-box {
+  box-shadow:
+    0 0 14px -4px color-mix(in srgb, var(--rf-glow-color, currentColor) 70%, transparent),
+    inset 0 0 10px -6px color-mix(in srgb, var(--rf-glow-color, currentColor) 70%, transparent);
+
+  [data-crt-glow="off"] & {
+    box-shadow: none;
+  }
+}
+
+@utility hazard-stripes {
+  background-image: repeating-linear-gradient(-45deg, currentColor 0 8px, transparent 8px 16px);
+}
+
+@utility scrollbar-crt {
+  scrollbar-width: thin;
+  scrollbar-color: var(--rf-dim) transparent;
+}
+
+@layer components {
+  .rf-scanlines {
+    overflow: hidden;
+    background: repeating-linear-gradient(
+      to bottom,
+      transparent 0,
+      transparent 2px,
+      var(--rf-scanline-color) 2px,
+      var(--rf-scanline-color) 3px
+    );
+  }
+
+  .rf-scanlines::after {
+    content: "";
+    position: absolute;
+    inset-inline: 0;
+    top: 0;
+    height: 18%;
+    background: linear-gradient(
+      to bottom,
+      transparent,
+      color-mix(in srgb, var(--rf-primary) 6%, transparent),
+      transparent
+    );
+    animation: rf-scan-roll 7s linear infinite;
+  }
+
+  .rf-vignette {
+    background: radial-gradient(ellipse at center, transparent 55%, rgb(0 0 0 / 0.65) 100%);
+  }
+
+  .rf-flicker {
+    background: color-mix(in srgb, var(--rf-primary) 3%, transparent);
+    mix-blend-mode: screen;
+    animation: rf-flicker 5s steps(1, end) infinite;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .rf-scanlines::after,
+    .rf-flicker {
+      animation: none;
+    }
+  }
+}
+
+@keyframes rf-blink {
+  50% {
+    opacity: 0.15;
+  }
+}
+
+@keyframes rf-crt-off {
+  0% {
+    clip-path: inset(0% 0% 0% 0%);
+    filter: brightness(1);
+  }
+  60% {
+    clip-path: inset(49.5% 0% 49.5% 0%);
+    filter: brightness(2);
+  }
+  100% {
+    clip-path: inset(49.5% 50% 49.5% 50%);
+    filter: brightness(3);
+  }
+}
+
+@keyframes rf-wipe-down {
+  from {
+    clip-path: inset(0% 0% 100% 0%);
+  }
+  to {
+    clip-path: inset(0% 0% 0% 0%);
+  }
+}
+
+@keyframes rf-wipe-right {
+  from {
+    clip-path: inset(0% 100% 0% 0%);
+  }
+  to {
+    clip-path: inset(0% 0% 0% 0%);
+  }
+}
+
+@keyframes rf-fade-in {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes rf-fade-out {
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes rf-line-in {
+  from {
+    clip-path: inset(0% 100% 0% 0%);
+  }
+  to {
+    clip-path: inset(0% 0% 0% 0%);
+  }
+}
+
+@keyframes rf-scan-roll {
+  from {
+    transform: translateY(-100%);
+  }
+  to {
+    transform: translateY(560%);
+  }
+}
+
+@keyframes rf-flicker {
+  0% {
+    opacity: 0.6;
+  }
+  7% {
+    opacity: 1;
+  }
+  8% {
+    opacity: 0.35;
+  }
+  9% {
+    opacity: 1;
+  }
+  48% {
+    opacity: 0.8;
+  }
+  50% {
+    opacity: 0.3;
+  }
+  51% {
+    opacity: 0.9;
+  }
+  100% {
+    opacity: 0.7;
+  }
+}
